@@ -1,0 +1,54 @@
+# ============================================================
+# DELUXEMENUS — CONFIGURATION PRINCIPALE
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+# Ce fichier enregistre tous les menus GUI du système d'emotes
+# auprès du plugin. Chaque entrée fait le lien entre un nom de
+# menu (utilisé dans les commandes "[openguimenu] nom") et le
+# fichier YAML qui le définit.
+#
+# Pour ajouter un nouveau menu, il suffit de l'ajouter ici
+# ET de créer le fichier .yml correspondant.
+# ============================================================
+
+# Niveau de log (HIGHEST = affiche tous les messages de debug).
+# À passer sur LOW ou OFF en production pour ne pas surcharger les logs.
+debug: HIGHEST
+
+# Vérifie automatiquement les mises à jour du plugin au démarrage.
+check_updates: true
+
+# ============================================================
+# ENREGISTREMENT DES MENUS
+# Format : nom_menu: {file: chemin/vers/fichier.yml}
+# Le chemin est relatif au dossier "gui_menus" de DeluxeMenus.
+# ============================================================
+gui_menus:
+ 
+  # #########################################################
+  #                                                         #
+  #                    MENU EMOTES                          #
+  #                                                         #
+  # #########################################################
+
+  # Menu principal : choix de la collection
+  emote:
+    file: emotes/emote.yml
+
+  # Collection Familier (animaux) — 2 pages
+  emotefamilier:
+    file: emotes/familier/emotefamilier.yml
+  emotefamilier2:
+    file: emotes/familier/emotefamilier2.yml
+
+  # Collection Environnement (nature, zones) — 2 pages
+  emoteenvironnement:
+    file: emotes/environnement/emoteenvironnement.yml
+  emoteenvironnement2:
+    file: emotes/environnement/emoteenvironnement2.yml
+
+  # Collection Lexoria (steampunk) — 2 pages
+  emotelexoria:
+    file: emotes/lexoria/emotelexoria.yml
+  emotelexoria2:
+    file: emotes/lexoria/emotelexoria2.yml

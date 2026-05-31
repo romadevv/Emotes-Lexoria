@@ -1,0 +1,62 @@
+# ============================================================
+# ITEMSADDER — CATÉGORIE : EMOTICONE
+# ============================================================
+# Ce fichier enregistre la collection dans le menu natif d'ItemsAdder.
+# Il définit :
+#   - l'icône de la collection (une emote représentative)
+#   - le nom affiché dans le menu
+#   - la permission globale pour accéder à la catégorie
+#   - la liste complète des emotes qu'elle contient
+# ============================================================
+info:
+  namespace: emotes
+categories:
+  emotes:
+    enabled: true
+    skip_if_already: false
+    icon: "emotes:joie"
+    name: "&#FF9900&lemotes"
+    permission: emotes.emotes
+    items:
+      - "emotes:amongus"
+      - "emotes:yeux"
+      - "emotes:joy"
+      - "emotes:joie"
+      - "emotes:ange"
+      - "emotes:choque"
+      - "emotes:crane"
+      - "emotes:confused"
+      - "emotes:confus"
+      - "emotes:gelé"
+      - "emotes:contagieux"
+      - "emotes:dislike"
+      - "emotes:endormi"
+      - "emotes:elegant"
+      - "emotes:flex"
+      - "emotes:fasciner"
+      - "emotes:enerve"
+      - "emotes:farceur"
+      - "emotes:peur"
+      - "emotes:like"
+      - "emotes:pleur"
+      - "emotes:nerd"
+      - "emotes:nause"
+      - "emotes:amoureux"
+      - "emotes:concerned"
+      - "emotes:langue"
+      - "emotes:neutre"
+      - "emotes:souriant"
+      - "emotes:sad"
+      - "emotes:triste"
+      - "emotes:vomit"
+      - "emotes:coeur"
+      - "emotes:broken_heart"
+      - "emotes:yellow_heart"
+      - "emotes:green_heart"
+      - "emotes:purple_heart"
+      - "emotes:blue_heart"
+      - "emotes:gif"
+      - "emotes:demon"
+      - "emotes:to_sigh"
+      - "emotes:enrhume"
+      - "emotes:gg"

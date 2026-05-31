@@ -1,0 +1,111 @@
+# ============================================================
+# MENU PRINCIPAL : GALERIE D'EMOTES
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+# Ce fichier est le point d'entrée du système d'emotes.
+# Il affiche les 4 collections disponibles et redirige le joueur
+# vers la galerie correspondante.
+#
+# Ce menu ne nécessite pas de permission spéciale pour être ouvert :
+# tous les joueurs y ont accès. Les restrictions se font au niveau
+# de chaque emote individuel.
+# ============================================================
+
+# Image de fond du menu, affichée via le resource pack custom.
+menu_title: ':offset_-48::emote3:'
+
+# Commande pour ouvrir ce menu : /emotes
+open_command: 
+- emotes
+register_command: true 
+
+# Son joué à l'ouverture (bruit de livre posé).
+open_commands: 
+  - "[sound] ITEM_BOOK_PUT"
+
+# 27 cases = 3 rangées de 9.
+size: 27
+
+# ============================================================
+# ITEMS DU MENU
+# ============================================================
+items:
+
+  # --- BORDURE DÉCORATIVE ---
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-9,17-26]
+
+  # --- COLLECTION : LEXORIA ---
+  # Case 10. Emotes thème steampunk, spécifiques au lore du serveur
+  # (bronze, engrenage, dirigeable, train, cuivre...).
+  # model_data: 10597 = icône custom de la collection Lexoria.
+  lexoria:
+    material: Paper
+    model_data: 10597
+    display_name: '&#FF9900&lLexoria'
+    slots:
+    - 10
+    lore:
+      - ''
+      - '&7Contient toutes les emotes de la collection'
+      - '&#FFFF55Lexoria'
+      - ''
+      - '&f力 &7Clique pour les visualiser'
+    click_commands:
+      - '[openguimenu] emotelexoria'          # Ouvre la page 1 de la collection Lexoria
+
+  # --- COLLECTION : EMOTICONE ---
+  # Case 12. Emotes génériques : visages expressifs, coeurs,
+  # réactions (joy, ange, démon, confus, nerd...).
+  emoticone:
+    material: Paper
+    model_data: 10514
+    display_name: '&#FF9900&lEmoticone'
+    slots:
+    - 12
+    lore:
+      - ''
+      - '&7Contient toutes les emotes de la collection'
+      - '&#FFFF55Emoticone'
+      - ''
+      - '&f力 &7Clique pour les visualiser'
+    click_commands:
+      - '[openguimenu] emoteemoticone'        # Ouvre la galerie des emoticones
+
+  # --- COLLECTION : ENVIRONNEMENT ---
+  # Case 14. Emotes inspirées des zones du serveur
+  # (betterave, blé, citrouille, lac, marais, mine...).
+  environnement:
+    material: Paper
+    model_data: 10588
+    display_name: '&#FF9900&lEnvironnement'
+    slots:
+    - 14
+    lore:
+      - ''
+      - '&7Contient toutes les emotes de la collection'
+      - '&#FFFF55Environnement'
+      - ''
+      - '&f力 &7Clique pour les visualiser'
+    click_commands:
+      - '[openguimenu] emoteenvironnement'    # Ouvre la page 1 de la collection Environnement
+
+  # --- COLLECTION : FAMILIER ---
+  # Case 16. Emotes d'animaux présents sur le serveur
+  # (poulet, cochon, renard, lion, tigre, tortue...).
+  familier:
+    material: paper
+    model_data: 10564
+    display_name: '&#FF9900&lFamilier'
+    slots:
+    - 16
+    lore:
+      - ''
+      - '&7Contient toutes les emotes de la collection'
+      - '&#FFFF55Familier'
+      - ''
+      - '&f力 &7Clique pour les visualiser'
+    click_commands:
+      - '[openguimenu] emotefamilier'         # Ouvre la page 1 de la collection Familier

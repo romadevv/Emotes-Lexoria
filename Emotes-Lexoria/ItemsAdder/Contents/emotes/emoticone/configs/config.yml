@@ -1,0 +1,607 @@
+# ============================================================
+# ITEMSADDER — EMOTES GÉNÉRIQUES (EMOTICONE)
+# Plugin : ItemsAdder (Minecraft)
+# ============================================================
+# Visages expressifs, coeurs, réactions. Utilise des font_images avec symboles Unicode.
+#
+# Structure identique à lexoria/configs/config.yml :
+#   - Section "items"       : objets dans la galerie native /ia gui
+#   - Section "font_images" : emotes tapables dans le chat (:nom:)
+#
+# Voir lexoria/configs/config.yml pour le détail complet
+# de chaque paramètre (permission, symbol, path, scale_ratio...).
+# ============================================================
+info:
+  namespace: "emotes"
+font_images:
+  amongus:
+    permission: emote.emoticone.amongus
+    path: "amongus"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+     
+  yeux:
+    permission: emote.emoticone.eyes
+    path: "eyes"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  joy:
+    permission: emote.emoticone.joy
+    path: "joy"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  joie:
+    permission: emote.emoticone.joy_2
+    path: "joy_2"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  ange:
+    permission: emote.emoticone.angel
+    path: "angel"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  choque:
+    permission: emote.emoticone.stunned
+    path: "stunned"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  crane:
+    permission: emote.emoticone.skull
+    path: "skull"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  confused:
+    permission: emote.emoticone.confused
+    path: "confused"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  confus:
+    permission: emote.emoticone.confused_2
+    path: "confused_2"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  gelé:
+    permission: emote.emoticone.frozen
+    path: "frozen"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  contagieux:
+    permission: emote.emoticone.contagious
+    path: "contagious"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  dislike:
+    permission: emote.emoticone.dislike
+    path: "dislike"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  endormi:
+    permission: emote.emoticone.sleeping
+    path: "sleeping"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  elegant:
+    permission: emote.emoticone.elegant
+    path: "elegant"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  flex:
+    permission: emote.emoticone.fachero
+    path: "fachero"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  fasciner:
+    permission: emote.emoticone.fascinated
+    path: "fascinated"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  enerve:
+    permission: emote.emoticone.angry
+    path: "angry"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  farceur:
+    permission: emote.emoticone.wink
+    path: "wink"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  peur:
+    permission: emote.emoticone.scream
+    path: "scream"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  like:
+    permission: emote.emoticone.like
+    path: "like"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  pleur:
+    permission: emote.emoticone.cry
+    path: "cry"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  nerd:
+    permission: emote.emoticone.nerd
+    path: "nerd"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  nause:
+    permission: emote.emoticone.nausea
+    path: "nausea"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  amoureux:
+    permission: emote.emoticone.eyes_hearts
+    path: "eyes_hearts"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  concerned:
+    permission: emote.emoticone.concerned
+    path: "concerned"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  langue:
+    permission: emote.emoticone.pull_tongue
+    path: "pull_tongue"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  neutre:
+    permission: emote.emoticone.without_expresion
+    path: "without_expresion"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  souriant:
+    permission: emote.emoticone.smiling
+    path: "smiling"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  sad:
+    permission: emote.emoticone.sad
+    path: "sad"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  triste:
+    permission: emote.emoticone.sad_2
+    path: "sad_2"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  vomit:
+    permission: emote.emoticone.vomit
+    path: "vomit"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  coeur:
+    permission: emote.emoticone.heart
+    path: "heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  broken_heart:
+    permission: emote.emoticone.broken_heart
+    path: "broken_heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  yellow_heart:
+    permission: emote.emoticone.yellow_heart
+    path: "yellow_heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  green_heart:
+    permission: emote.emoticone.green_heart
+    path: "green_heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  purple_heart:
+    permission: emote.emoticone.purple_heart
+    path: "purple_heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  blue_heart:
+    permission: emote.emoticone.blue_heart
+    path: "blue_heart"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  gif:
+    permission: emote.emoticone.gif
+    path: "gif"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  demon:
+    permission: emote.emoticone.demon
+    path: "demon"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  to_sigh:
+    permission: emote.emoticone.to_sigh
+    path: "to_sigh"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  enrhume:
+    permission: emote.emoticone.sneeze
+    path: "sneeze"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  gg:
+    permission: emote.emoticone.gg
+    path: "gg"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+items:
+  amongus:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: amongus
+      textures:
+      - emotes:amongus
+  yeux:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: eyes
+      textures:
+      - emotes:eyes
+  joy:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: joy
+      textures:
+      - emotes:joy
+  joie:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: joy_2
+      textures:
+      - emotes:joy_2
+  ange:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: angel
+      textures:
+      - emotes:angel
+  choque:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: stunned
+      textures:
+      - emotes:stunned
+  crane:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: skull
+      textures:
+      - emotes:skull
+  confused:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: confused
+      textures:
+      - emotes:confused
+  confus:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: confused_2
+      textures:
+      - emotes:confused_2
+  gel:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: frozen
+      textures:
+      - emotes:frozen
+  contagieux:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: contagious
+      textures:
+      - emotes:contagious
+  dislike:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: dislike
+      textures:
+      - emotes:dislike
+  endormi:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: sleeping
+      textures:
+      - emotes:sleeping
+  elegant:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: elegant
+      textures:
+      - emotes:elegant
+  flex:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: fachero
+      textures:
+      - emotes:fachero
+  fasciner:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: fascinated
+      textures:
+      - emotes:fascinated
+  enerve:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: angry
+      textures:
+      - emotes:angry
+  farceur:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: wink
+      textures:
+      - emotes:wink
+  peur:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: scream
+      textures:
+      - emotes:scream
+  like:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: like
+      textures:
+      - emotes:like
+  pleur:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: cry
+      textures:
+      - emotes:cry
+  nerd:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: nerd
+      textures:
+      - emotes:nerd
+  nause:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: nausea
+      textures:
+      - emotes:nausea
+  amoureux:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: eyes_hearts
+      textures:
+      - emotes:eyes_hearts
+  concerned:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: concerned
+      textures:
+      - emotes:concerned
+  langue:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: pull_tongue
+      textures:
+      - emotes:pull_tongue
+  neutre:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: without_expresion
+      textures:
+      - emotes:without_expresion
+  souriant:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: smiling
+      textures:
+      - emotes:smiling
+  sad:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: sad
+      textures:
+      - emotes:sad
+  triste:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: sad_2
+      textures:
+      - emotes:sad_2
+  vomit:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: vomit
+      textures:
+      - emotes:vomit
+  coeur:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: heart
+      textures:
+      - emotes:heart
+  broken_heart:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: broken_heart
+      textures:
+      - emotes:broken_heart
+  yellow_heart:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: yellow_heart
+      textures:
+      - emotes:yellow_heart
+  green_heart:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: green_heart
+      textures:
+      - emotes:green_heart
+  purple_heart:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: purple_heart
+      textures:
+      - emotes:purple_heart
+  blue_heart:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: blue_heart
+      textures:
+      - emotes:blue_heart
+  gif:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: gif
+      textures:
+      - emotes:gif
+  demon:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: demon
+      textures:
+      - emotes:demon
+  to_sigh:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: to_sigh
+      textures:
+      - emotes:to_sigh
+  enrhume:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: sneeze
+      textures:
+      - emotes:sneeze
+  gg:
+    display_name: ""
+    resource:
+      material: paper
+      generate: true
+      model_path: gg
+      textures:
+      - emotes:gg

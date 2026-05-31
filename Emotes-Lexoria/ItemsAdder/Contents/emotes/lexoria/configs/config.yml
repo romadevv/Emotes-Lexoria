@@ -1,0 +1,460 @@
+# ============================================================
+# ITEMSADDER — CONFIGURATION DES EMOTES : COLLECTION LEXORIA
+# Plugin : ItemsAdder (Minecraft)
+# ============================================================
+# Ce fichier définit les emotes de la collection "Lexoria" :
+# thème steampunk propre au serveur (cuivre, machines, outils...).
+#
+# Il contient deux sections distinctes :
+#
+#   1. "items"       → Définit les objets custom affichés dans
+#                      le menu de collection natif d'ItemsAdder
+#                      (pas dans DeluxeMenus).
+#
+#   2. "font_images" → Définit les vrais emotes utilisables dans
+#                      le chat. C'est ici que la magie opère :
+#                      chaque emote est associé à un caractère
+#                      Unicode qui sera remplacé par une image
+#                      dans le chat des joueurs.
+#
+# ASTUCE TECHNIQUE — Les symboles Unicode :
+# ItemsAdder remplace un caractère Unicode "inutilisé" par une
+# image dans la police de caractères du jeu (via le resource pack).
+# Les caractères chinois sont utilisés car ils sont présents dans
+# l'encodage Unicode mais rarement tapés par des joueurs, ce qui
+# évite les conflits. Chaque emote a un numéro de séquence noté
+# en commentaire (ex: "819ème symbole") pour garder une trace.
+# ============================================================
+
+# Namespace : préfixe unique de ce pack de contenu.
+# Toutes les emotes seront appelées "emotes:nom_emote".
+info:
+  namespace: emotes
+
+# ============================================================
+# SECTION 1 : ITEMS (objets affichés dans la galerie ItemsAdder)
+# ============================================================
+# Ces items définissent comment l'emote apparaît dans l'interface
+# native d'ItemsAdder (menu /ia gui). Chaque item pointe vers un
+# modèle 3D (.json) et une texture (.png) du resource pack.
+#
+# "generate: false" signifie que le model_data (CustomModelData)
+# est géré manuellement dans le fichier .json, et non généré
+# automatiquement par ItemsAdder.
+# ============================================================
+items:
+
+  # --- EMOTE : BRONZE ---
+  # Permission requise pour utiliser cet emote dans le chat.
+  # "emote.lexoria.bronze" est attribuée par rang via LuckPerms.
+  bronze:
+    permission: "emote.lexoria.bronze"
+    display_name: "Bronze"
+    resource:
+      material: PAPER                        # Support de l'item (papier, car léger et neutral)
+      generate: false                        # Modèle géré manuellement
+      model_path: bronze                     # Chemin vers bronze.json dans le resource pack
+      textures:
+      - bronze                               # Texture bronze.png associée au modèle
+
+  # --- EMOTE : VOITURE ---
+  # permission: "*" = accessible par tous les joueurs sans restriction.
+  car:
+    permission: "*"
+    display_name: "Voiture"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: car
+      textures:
+      - car
+
+  # --- EMOTE : CHAÎNE ---
+  chain:
+    permission: "*"
+    display_name: "Chaîne"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: chain
+      textures:
+      - chain
+
+  # --- EMOTE : HORLOGE ---
+  clock:
+    permission: "*"
+    display_name: "Horloge"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: clock
+      textures:
+      - clock
+
+  # --- EMOTE : CUIVRE ---
+  copper:
+    permission: "*"
+    display_name: "Cuivre"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: copper
+      textures:
+      - copper
+
+  # --- EMOTE : GOLEM DE CUIVRE ---
+  copper_golem:
+    permission: "*"
+    display_name: "Golem de Cuivre"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: copper_golem
+      textures:
+      - copper_golem
+
+  # --- EMOTE : TUYAU DE CUIVRE ---
+  copper_tuyau:
+    permission: "*"
+    display_name: "Tuyau de Cuivre"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: copper_tuyau
+      textures:
+      - copper_tuyau
+
+  # --- EMOTE : DIRIGEABLE ---
+  dirigeable:
+    permission: "*"
+    display_name: "Dirigeable"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: dirigeable
+      textures:
+      - dirigeable
+
+  # --- EMOTE : ENGRENAGE ---
+  engrenage:
+    permission: "*"
+    display_name: "Engrenage"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: engrenage
+      textures:
+      - engrenage
+
+  fishing_rod:
+    permission: "*"
+    display_name: "Canne à Pêche"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: fishing_rod
+      textures:
+      - fishing_rod
+
+  fumee:
+    permission: "*"
+    display_name: "Fumée"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: fumee
+      textures:
+      - fumee
+
+  generator:
+    permission: "*"
+    display_name: "Générateur"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: generator
+      textures:
+      - generator
+
+  hoe:
+    permission: "*"
+    display_name: "Houe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: hoe
+      textures:
+      - hoe
+
+  levier:
+    permission: "*"
+    display_name: "Levier"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: levier
+      textures:
+      - levier
+
+  pickaxe:
+    permission: "*"
+    display_name: "Pioche"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: pickaxe
+      textures:
+      - pickaxe
+
+  piston:
+    permission: "*"
+    display_name: "Piston"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: piston
+      textures:
+      - piston
+
+  rails:
+    permission: "*"
+    display_name: "Rails"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: rails
+      textures:
+      - rails
+
+  train:
+    permission: "*"
+    display_name: "Train"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: train
+      textures:
+      - train
+
+  vapeur:
+    permission: "*"
+    display_name: "Vapeur"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: vapeur
+      textures:
+      - vapeur
+
+# ============================================================
+# SECTION 2 : FONT_IMAGES (emotes utilisables dans le chat)
+# ============================================================
+# C'est ici que chaque emote devient un emoji tapable dans le chat.
+#
+# Fonctionnement :
+#   1. Un caractère Unicode est réservé pour cet emote (ex: "付")
+#   2. ItemsAdder injecte une image dans la police du jeu à la
+#      place de ce caractère via le resource pack
+#   3. Quand un joueur tape ":nom_emote:" dans le chat,
+#      le plugin remplace ce texte par le caractère Unicode,
+#      qui s'affiche comme une image pour tous les joueurs
+#      ayant le resource pack
+#
+# Paramètres :
+#   permission   → qui peut utiliser cet emote dans le chat
+#   symbol       → caractère Unicode réservé (chinois pour éviter les conflits)
+#   path         → nom du fichier texture (.png) sans extension
+#   scale_ratio  → taille de l'image (10 = taille standard en jeu)
+#   y_position   → alignement vertical par rapport au texte (8 = centré)
+#   show_in_gui  → affiche l'emote dans le menu natif /ia gui
+# ============================================================
+font_images:
+
+  # --- EMOTE : BRONZE ---
+  # Pour utiliser : taper :bronze: dans le chat
+  # Symbole Unicode : "付" (819ème caractère chinois de la liste de référence)
+  # Seul emote de la collection avec une permission restrictive (non "*").
+  bronze:
+    permission: emote.lexoria.bronze         # Permission spécifique (réservé à certains rangs)
+    symbol: "付"                             # Caractère Unicode remplacé par l'image
+    path: "bronze"                           # Fichier texture : bronze.png
+    scale_ratio: 10                          # Taille standard
+    y_position: 8                            # Alignement vertical centré
+    show_in_gui: true                        # Visible dans le menu /ia gui
+
+  # --- EMOTE : VOITURE ---
+  # Pour utiliser : taper :voiture: dans le chat
+  voiture:
+    permission: emote.lexoria.car            # Permis à tous ("*" dans items, cohérent)
+    symbol: "伯"                             # 820ème symbole
+    path: "car"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : CHAINE ---
+  chaine:
+    permission: emote.lexoria.chain
+    symbol: "慢"                             # 821ème symbole
+    path: "chain"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : HORLOGE ---
+  horloge:
+    permission: emote.lexoria.clock
+    symbol: "欧"                             # 822ème symbole
+    path: "clock"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : CUIVRE ---
+  cuivre:
+    permission: emote.lexoria.copper
+    symbol: "换"                             # 823ème symbole
+    path: "copper"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : GOLEM DE CUIVRE ---
+  golemcuivre:
+    permission: emote.lexoria.copper_golem
+    symbol: "闻"                             # 824ème symbole
+    path: "copper_golem"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : TUYAU DE CUIVRE ---
+  tuyaucuivre:
+    permission: emote.lexoria.copper_tuyau
+    symbol: "危"                             # 825ème symbole
+    path: "copper_tuyau"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : DIRIGEABLE ---
+  dirigeable:
+    permission: emote.lexoria.dirigeable
+    symbol: "忙"                             # 826ème symbole
+    path: "dirigeable"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : ENGRENAGE ---
+  engrenage:
+    permission: emote.lexoria.engrenage
+    symbol: "核"                             # 827ème symbole
+    path: "engrenage"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : CANNE À PÊCHE ---
+  canneapeche:
+    permission: emote.lexoria.fishing_rod
+    symbol: "暗"                             # 828ème symbole
+    path: "fishing_rod"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : FUMÉE ---
+  fumee:
+    permission: emote.lexoria.fumee
+    symbol: "姐"                             # 829ème symbole
+    path: "fumee"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : GÉNÉRATEUR ---
+  generateur:
+    permission: emote.lexoria.generator
+    symbol: "介"                             # 830ème symbole
+    path: "generator"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : HOUE ---
+  houe:
+    permission: emote.lexoria.hoe
+    symbol: "坏"                             # 831ème symbole
+    path: "hoe"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : LEVIER ---
+  levier:
+    permission: emote.lexoria.levier
+    symbol: "讨"                             # 832ème symbole
+    path: "levier"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : PIOCHE ---
+  pioche:
+    permission: emote.lexoria.pickaxe
+    symbol: "丽"                             # 833ème symbole
+    path: "pickaxe"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : PISTON ---
+  piston:
+    permission: emote.lexoria.piston
+    symbol: "良"                             # 834ème symbole
+    path: "piston"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : RAILS ---
+  rails:
+    permission: emote.lexoria.rails
+    symbol: "序"                             # 835ème symbole
+    path: "rails"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : TRAIN ---
+  train:
+    permission: emote.lexoria.train
+    symbol: "升"                             # 836ème symbole
+    path: "train"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE : VAPEUR ---
+  vapeur:
+    permission: emote.lexoria.vapeur
+    symbol: "监"                             # 837ème symbole
+    path: "vapeur"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+
+  # --- EMOTE SPÉCIAL : CHROMA (PARTICULES) ---
+  # Cet emote est différent des autres : il affiche une icône
+  # de particules et est lié au système de particules cosmétiques
+  # du serveur (permission "particules.lexoria.chroma").
+  # Son numéro de séquence saute à 1095 car il a été ajouté plus
+  # tard indépendamment de la série principale.
+  chroma:
+    permission: particules.lexoria.chroma    # Permission différente : système de particules
+    symbol: "轮"                             # 1095ème symbole (ajouté hors séquence)
+    path: "icon_particules"                  # Icône générique de particules
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true

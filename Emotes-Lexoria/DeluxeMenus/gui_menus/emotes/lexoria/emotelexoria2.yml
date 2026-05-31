@@ -1,0 +1,415 @@
+# ============================================================
+# GALERIE D'EMOTES 
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+#  canne à pêche, fumée, générateur, houe, levier, pioche, piston, rails, train, chroma (particules).
+#
+# Même fonctionnement que emotelexoria.yml :
+# - Double item par slot (verrouillé priorité 2 / déverrouillé priorité 1)
+# - Item déverrouillé visible seulement si le joueur a la permission
+# - Enchantement caché pour l'effet brillant sur les items déverrouillés
+# - Boutons de navigation (page précédente / suivante / retour menu)
+# ============================================================
+menu_title: ':offset_-48::emote:'
+size: 54
+items:
+
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-8,45-48,50,51,52,53,9,18,27,36,17,26,35,44]
+
+
+  'canneapeche':
+    material: paper
+    model_data: 10602
+    slot: 20
+    priority: 2
+    display_name: '&f暗'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:canneapeche: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'canneapeche-obtenu':
+    material: paper
+    model_data: 10602
+    slot: 20
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f暗'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:canneapeche: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.fishing_rod'
+
+
+  'fumee':
+    material: paper
+    model_data: 10603
+    slot: 21
+    priority: 2
+    display_name: '&f姐'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:fumee: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'fumee-obtenu':
+    material: paper
+    model_data: 10603
+    slot: 21
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f姐'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:fumee: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.fumee'
+
+
+  'generateur':
+    material: paper
+    model_data: 10604
+    slot: 22
+    priority: 2
+    display_name: '&f介'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:generateur: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'generateur-obtenu':
+    material: paper
+    model_data: 10604
+    slot: 22
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f介'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:generateur: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.generator'
+
+
+  'houe':
+    material: paper
+    model_data: 10605
+    slot: 23
+    priority: 2
+    display_name: '&f坏'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:houe: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'houe-obtenu':
+    material: paper
+    model_data: 10605
+    slot: 23
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f坏'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:houe: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.hoe'
+
+
+  'levier':
+    material: paper
+    model_data: 10606
+    slot: 24
+    priority: 2
+    display_name: '&f讨'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:levier: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'levier-obtenu':
+    material: paper
+    model_data: 10606
+    slot: 24
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f讨'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:levier: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.levier'
+
+
+  'pioche':
+    material: paper
+    model_data: 10607
+    slot: 29
+    priority: 2
+    display_name: '&f丽'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:pioche: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'pioche-obtenu':
+    material: paper
+    model_data: 10607
+    slot: 29
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f丽'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:pioche: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.pickaxe'
+
+
+  'piston':
+    material: paper
+    model_data: 10608
+    slot: 30
+    priority: 2
+    display_name: '&f良'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:piston: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'piston-obtenu':
+    material: paper
+    model_data: 10608
+    slot: 30
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f良'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:piston: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.piston'
+
+
+  'rails':
+    material: paper
+    model_data: 10609
+    slot: 31
+    priority: 2
+    display_name: '&f序'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:rails: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'rails-obtenu':
+    material: paper
+    model_data: 10609
+    slot: 31
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f序'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:rails: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.rails'
+
+
+  'train':
+    material: paper
+    model_data: 10610
+    slot: 32
+    priority: 2
+    display_name: '&f升'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:train: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'train-obtenu':
+    material: paper
+    model_data: 10610
+    slot: 32
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f升'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:train: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.train'
+
+
+  'chroma':
+    material: paper
+    model_data: 10612
+    slot: 33
+    priority: 2
+    display_name: '&f轮'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:chroma: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'chroma-obtenu':
+    material: paper
+    model_data: 10612
+    slot: 33
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f轮'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:chroma: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.chroma'
+
+
+  pageprecedente:
+    material: hdb-37794
+    slot: 47
+    display_name: '&#FF9900&lPage précédente'
+    lore:
+      - ''
+      - '&f力 &7Pour aller à la page précédente'
+    left_click_commands:
+      - '[openguimenu] emotelexoria'
+    right_click_commands:
+      - '[openguimenu] emotelexoria'
+
+  retourmenu:
+    material: hdb-37793
+    slot: 49
+    display_name: '&#FF9900&lCollection'
+    lore:
+      - ''
+      - '&f力 &7Pour retourner au menu des collection'
+    left_click_commands:
+      - '[openguimenu] emote'
+    right_click_commands:
+      - '[openguimenu] emote'

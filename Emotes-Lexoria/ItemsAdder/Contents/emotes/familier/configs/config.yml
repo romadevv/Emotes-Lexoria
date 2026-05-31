@@ -1,0 +1,258 @@
+# ============================================================
+# ITEMSADDER — EMOTES FAMILIER
+# Plugin : ItemsAdder (Minecraft)
+# ============================================================
+# Animaux et familiers. Même structure que lexoria/config.yml.
+#
+# Structure identique à lexoria/configs/config.yml :
+#   - Section "items"       : objets dans la galerie native /ia gui
+#   - Section "font_images" : emotes tapables dans le chat (:nom:)
+#
+# Voir lexoria/configs/config.yml pour le détail complet
+# de chaque paramètre (permission, symbol, path, scale_ratio...).
+# ============================================================
+info:
+  namespace: emotes
+items:
+  bat:
+    permission: "*"
+    display_name: "Chauve Souris"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: bat
+      textures:
+      - bat
+  boar:
+    permission: "*"
+    display_name: "Ours"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: boar
+      textures:
+      - boar
+  chicken:
+    permission: "*"
+    display_name: "Poulet"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: chicken
+      textures:
+      - chicken
+  flaman_rose:
+    permission: "*"
+    display_name: "Flamant Rose"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: flaman_rose
+      textures:
+      - flaman_rose
+  fox:
+    permission: "*"
+    display_name: "Renard"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: fox
+      textures:
+      - fox
+  goelan:
+    permission: "*"
+    display_name: "Goéland"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: goelan
+      textures:
+      - goelan
+  herisson:
+    permission: "*"
+    display_name: "Hérisson"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: herisson
+      textures:
+      - herisson
+  lion:
+    permission: "*"
+    display_name: "Lion"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: lion
+      textures:
+      - lion
+  monkey:
+    permission: "*"
+    display_name: "Singe"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: monkey
+      textures:
+      - monkey
+  pig:
+    permission: "*"
+    display_name: "Cochon"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: pig
+      textures:
+      - pig
+  polar_boar:
+    permission: "*"
+    display_name: "Sanglier Polaire"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: polar_boar
+      textures:
+      - polar_boar
+  requin:
+    permission: "*"
+    display_name: "Requin"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: requin
+      textures:
+      - requin
+  tiger:
+    permission: "*"
+    display_name: "Tigre"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: tiger
+      textures:
+      - tiger
+  turtle:
+    permission: "*"
+    display_name: "Tortue"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: turtle
+      textures:
+      - turtle
+  wolf:
+    permission: "*"
+    display_name: "Loup"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: wolf
+      textures:
+      - wolf
+
+font_images:
+  chauvesouris:
+    permission: emote.familier.bat
+    symbol : "顿" # https://chine.in/mandarin/liste/ - 793ème symbole
+    path: "bat"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  ours:
+    permission: emote.familier.boar
+    symbol : "敢" # https://chine.in/mandarin/liste/ - 794ème symbole
+    path: "boar"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  poulet:
+    permission: emote.familier.chicken
+    symbol : "守" # https://chine.in/mandarin/liste/ - 795ème symbole
+    path: "chicken"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  flamantrose:
+    permission: emote.familier.flaman_rose
+    symbol : "酒" # https://chine.in/mandarin/liste/ - 796ème symbole
+    path: "flaman_rose"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  renard:
+    permission: emote.familier.fox
+    symbol : "岛" # https://chine.in/mandarin/liste/ - 797ème symbole
+    path: "fox"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  goeland:
+    permission: emote.familier.goelan
+    symbol : "央" # https://chine.in/mandarin/liste/ - 798ème symbole
+    path: "goelan"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  herisson:
+    permission: emote.familier.herisson
+    symbol : "托" # https://chine.in/mandarin/liste/ - 799ème symbole
+    path: "herisson"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  lion:
+    permission: emote.familier.lion
+    symbol : "户" # https://chine.in/mandarin/liste/ - 800ème symbole
+    path: "lion"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  singe:
+    permission: emote.familier.monkey
+    symbol : "烈" # https://chine.in/mandarin/liste/ - 801ème symbole
+    path: "monkey"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  cochon:
+    permission: emote.familier.pig
+    symbol : "洋" # https://chine.in/mandarin/liste/ - 802ème symbole
+    path: "pig"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  ourspolaire:
+    permission: emote.familier.polar_boar
+    symbol : "哥" # https://chine.in/mandarin/liste/ - 803ème symbole
+    path: "polar_boar"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  requin:
+    permission: emote.familier.requin
+    symbol : "索" # https://chine.in/mandarin/liste/ - 804ème symbole
+    path: "requin"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  tigre:
+    permission: emote.familier.tiger
+    symbol : "胡" # https://chine.in/mandarin/liste/ - 805ème symbole
+    path: "tiger"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  tortue:
+    permission: emote.familier.turtle
+    symbol : "款" # https://chine.in/mandarin/liste/ - 806ème symbole
+    path: "turtle"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  loup:
+    permission: emote.familier.wolf
+    symbol : "靠" # https://chine.in/mandarin/liste/ - 807ème symbole
+    path: "wolf"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true

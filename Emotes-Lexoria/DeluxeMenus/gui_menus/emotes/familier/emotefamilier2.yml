@@ -1,0 +1,230 @@
+# ============================================================
+# GALERIE D'EMOTES 
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+# Suite de la collection Familier (sanglier polaire, tortue, loup, etc.).
+#
+# Même fonctionnement que emotelexoria.yml :
+# - Double item par slot (verrouillé priorité 2 / déverrouillé priorité 1)
+# - Item déverrouillé visible seulement si le joueur a la permission
+# - Enchantement caché pour l'effet brillant sur les items déverrouillés
+# - Boutons de navigation (page précédente / suivante / retour menu)
+# ============================================================
+menu_title: ':offset_-48::emote:'
+size: 54
+items:
+
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-8,45-49,50,51,52,53,9,18,27,36,17,26,35,44]
+
+
+  'requin':
+    material: paper
+    model_data: 10563
+    slot: 20
+    priority: 2
+    display_name: '&f索'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:requin: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'requin-obtenu':
+    material: paper
+    model_data: 10563
+    slot: 20
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f索'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:requin: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.familier.requin'
+
+
+  'ourspolaire':
+    material: paper
+    model_data: 10562
+    slot: 21
+    priority: 2
+    display_name: '&f哥'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:ourspolaire: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'ourspolaire-obtenu':
+    material: paper
+    model_data: 10562
+    slot: 21
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f哥'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:ourspolaire: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.familier.polar_boar'
+
+
+  'tigre':
+    material: paper
+    model_data: 10564
+    slot: 22
+    priority: 2
+    display_name: '&f胡'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:tigre: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'tigre-obtenu':
+    material: paper
+    model_data: 10564
+    slot: 22
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f胡'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:tigre: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.familier.tiger'
+
+
+  'lion':
+    material: paper
+    model_data: 10559
+    slot: 23
+    priority: 2
+    display_name: '&f户'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:lion: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'lion-obtenu':
+    material: paper
+    model_data: 10559
+    slot: 23
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f户'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:lion: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.familier.lion'
+
+
+  'ours':
+    material: paper
+    model_data: 10553
+    slot: 24
+    priority: 2
+    display_name: '&f敢'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:ours: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'ours-obtenu':
+    material: paper
+    model_data: 10553
+    slot: 24
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f敢'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:ours: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.familier.boar'
+
+
+  pageprecedente:
+    material: hdb-37794
+    slot: 47
+    display_name: '&#FF9900&lPage précédente'
+    lore:
+      - ''
+      - '&f力 &7Pour aller à la page précédente'
+    left_click_commands:
+      - '[openguimenu] emotefamilier'
+    right_click_commands:
+      - '[openguimenu] emotefamilier'
+
+  retourmenu:
+    material: hdb-37793
+    slot: 49
+    display_name: '&#FF9900&lCollection'
+    lore:
+      - ''
+      - '&f力 &7Pour retourner au menu des collection'
+    left_click_commands:
+      - '[openguimenu] emote'
+    right_click_commands:
+      - '[openguimenu] emote'

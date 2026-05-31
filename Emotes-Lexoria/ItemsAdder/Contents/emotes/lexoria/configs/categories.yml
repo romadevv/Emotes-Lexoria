@@ -1,0 +1,39 @@
+# ============================================================
+# ITEMSADDER — CATÉGORIE : LEXORIA
+# ============================================================
+# Ce fichier enregistre la collection dans le menu natif d'ItemsAdder.
+# Il définit :
+#   - l'icône de la collection (une emote représentative)
+#   - le nom affiché dans le menu
+#   - la permission globale pour accéder à la catégorie
+#   - la liste complète des emotes qu'elle contient
+# ============================================================
+info:
+  namespace: emotes
+categories:
+  lexoria:
+    enabled: true
+    skip_if_already: false
+    icon: "emotes:dirigeable"
+    name: "&#FF9900Lexoria"
+    permission: emotes.lexoria
+    items:
+      - "emotes:bronze"
+      - "emotes:car"
+      - "emotes:chain"
+      - "emotes:clock"
+      - "emotes:copper"
+      - "emotes:copper_golem"
+      - "emotes:copper_tuyau"
+      - "emotes:dirigeable"
+      - "emotes:engrenage"
+      - "emotes:fishing_rod"
+      - "emotes:fumee"
+      - "emotes:generator"
+      - "emotes:hoe"
+      - "emotes:levier"
+      - "emotes:pickaxe"
+      - "emotes:piston"
+      - "emotes:rails"
+      - "emotes:train"
+      - "emotes:vapeur"

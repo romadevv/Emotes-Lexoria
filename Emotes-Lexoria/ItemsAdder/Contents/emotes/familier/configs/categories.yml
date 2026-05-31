@@ -1,0 +1,35 @@
+# ============================================================
+# ITEMSADDER — CATÉGORIE : FAMILIER
+# ============================================================
+# Ce fichier enregistre la collection dans le menu natif d'ItemsAdder.
+# Il définit :
+#   - l'icône de la collection (une emote représentative)
+#   - le nom affiché dans le menu
+#   - la permission globale pour accéder à la catégorie
+#   - la liste complète des emotes qu'elle contient
+# ============================================================
+info:
+  namespace: emotes
+categories:
+  animaux:
+    enabled: true
+    skip_if_already: false
+    icon: "emotes:fox"
+    name: "&#FF9900&lFamiliers"
+    permission: emotes.animaux
+    items:
+      - "emotes:bat"
+      - "emotes:boar"
+      - "emotes:chicken"
+      - "emotes:flaman_rose"
+      - "emotes:fox"
+      - "emotes:goelan"
+      - "emotes:herisson"
+      - "emotes:lion"
+      - "emotes:monkey"
+      - "emotes:pig"
+      - "emotes:polar_boar"
+      - "emotes:requin"
+      - "emotes:tiger"
+      - "emotes:turtle"
+      - "emotes:wolf"

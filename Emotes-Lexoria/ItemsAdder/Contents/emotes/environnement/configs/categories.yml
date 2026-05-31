@@ -1,0 +1,31 @@
+# ============================================================
+# ITEMSADDER — CATÉGORIE : ENVIRONNEMENT
+# ============================================================
+# Ce fichier enregistre la collection dans le menu natif d'ItemsAdder.
+# Il définit :
+#   - l'icône de la collection (une emote représentative)
+#   - le nom affiché dans le menu
+#   - la permission globale pour accéder à la catégorie
+#   - la liste complète des emotes qu'elle contient
+# ============================================================
+info:
+  namespace: emotes
+categories:
+  environnement:
+    enabled: true
+    skip_if_already: false
+    icon: "emotes:lac"
+    name: "&#FF9900&lEnvironnement"
+    permission: emotes.environnement
+    items:
+      - "emotes:bettrut"
+      - "emotes:ble"
+      - "emotes:carriere"
+      - "emotes:carrots"
+      - "emotes:citrouille"
+      - "emotes:lac"
+      - "emotes:marecages"
+      - "emotes:melon"
+      - "emotes:mine1"
+      - "emotes:mine2"
+      - "emotes:potatoes"

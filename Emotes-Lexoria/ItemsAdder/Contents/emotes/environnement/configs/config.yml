@@ -1,0 +1,194 @@
+# ============================================================
+# ITEMSADDER — EMOTES ENVIRONNEMENT
+# Plugin : ItemsAdder (Minecraft)
+# ============================================================
+# Nature et zones du serveur. Même structure que lexoria/config.yml.
+#
+# Structure identique à lexoria/configs/config.yml :
+#   - Section "items"       : objets dans la galerie native /ia gui
+#   - Section "font_images" : emotes tapables dans le chat (:nom:)
+#
+# Voir lexoria/configs/config.yml pour le détail complet
+# de chaque paramètre (permission, symbol, path, scale_ratio...).
+# ============================================================
+info:
+  namespace: emotes
+items:
+  bettrut:
+    permission: "*"
+    display_name: "Betterave"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: bettrut
+      textures:
+      - bettrut
+  ble:
+    permission: "*"
+    display_name: "Blé"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: ble
+      textures:
+      - ble
+  carriere:
+    permission: "*"
+    display_name: "Carrière"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: carriere
+      textures:
+      - carriere
+  carrots:
+    permission: "*"
+    display_name: "Carottes"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: carrots
+      textures:
+      - carrots
+  citrouille:
+    permission: "*"
+    display_name: "Citrouille"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: citrouille
+      textures:
+      - citrouille
+  lac:
+    permission: "*"
+    display_name: "Lac"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: lac
+      textures:
+      - lac
+  marecages:
+    permission: "*"
+    display_name: "Marécages"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: marecages
+      textures:
+      - marecages
+  melon:
+    permission: "*"
+    display_name: "Melon"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: melon
+      textures:
+      - melon
+  mine1:
+    permission: "*"
+    display_name: "Mine 1"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: mine1
+      textures:
+      - mine1
+  mine2:
+    permission: "*"
+    display_name: "Mine 2"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: mine2
+      textures:
+      - mine2
+  potatoes:
+    permission: "*"
+    display_name: "Pommes de Terre"
+    resource:
+      material: PAPER
+      generate: false
+      model_path: potatoes
+      textures:
+      - potatoes
+      
+font_images:
+  betterave:
+    permission: ia.user.image.use.emote.environnement.bettrut
+    symbol: "评" # https://chine.in/mandarin/liste/ - 808ème symbole
+    path: "bettrut"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  ble:
+    permission: ia.user.image.use.emote.environnement.ble
+    symbol: "版" # https://chine.in/mandarin/liste/ - 809ème symbole
+    path: "ble"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  carriere:
+    permission: ia.user.image.use.emote.environnement.carriere
+    symbol: "临" # https://chine.in/mandarin/liste/ - 819ème symbole
+    path: "carriere"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  carottes:
+    permission: ia.user.image.use.emote.environnement.carrots
+    symbol: "座" # https://chine.in/mandarin/liste/ - 811ème symbole
+    path: "carrots"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  citrouille:
+    permission: ia.user.image.use.emote.environnement.citrouille
+    symbol: "释" # https://chine.in/mandarin/liste/ - 812ème symbole
+    path: "citrouille"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  lac:
+    permission: ia.user.image.use.emote.environnement.lac
+    symbol: "景" # https://chine.in/mandarin/liste/ - 813ème symbole
+    path: "lac"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  marecages:
+    permission: ia.user.image.use.emote.environnement.marecages
+    symbol: "顾" # https://chine.in/mandarin/liste/ - 814ème symbole
+    path: "marecages"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  melon:
+    permission: ia.user.image.use.emote.environnement.melon
+    symbol: "弟" # https://chine.in/mandarin/liste/ - 815ème symbole
+    path: "melon"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  mine1:
+    permission: ia.user.image.use.emote.environnement.mine1
+    symbol: "登" # https://chine.in/mandarin/liste/ - 816ème symbole
+    path: "mine1"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  mine2:
+    permission: ia.user.image.use.emote.environnement.mine2
+    symbol: "货" # https://chine.in/mandarin/liste/ - 817ème symbole
+    path: "mine2"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true
+  pommesdeterre:
+    permission: ia.user.image.use.emote.environnement.potatoes
+    symbol: "互" # https://chine.in/mandarin/liste/ - 818ème symbole
+    path: "potatoes"
+    scale_ratio: 10
+    y_position: 8
+    show_in_gui: true  

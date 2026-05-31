@@ -1,0 +1,415 @@
+# ============================================================
+# GALERIE D'EMOTES 
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+#  betterave, blé, carotte, citrouille, goéland, lac, marais, melon, mines.
+#
+# Même fonctionnement que emotelexoria.yml :
+# - Double item par slot (verrouillé priorité 2 / déverrouillé priorité 1)
+# - Item déverrouillé visible seulement si le joueur a la permission
+# - Enchantement caché pour l'effet brillant sur les items déverrouillés
+# - Boutons de navigation (page précédente / suivante / retour menu)
+# ============================================================
+menu_title: ':offset_-48::emote:'
+size: 54
+items:
+
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-8,45-48,50,52,53,9,18,27,36,17,26,35,44]
+
+
+  'betterave':
+    material: paper
+    model_data: 10582
+    slot: 20
+    priority: 2
+    display_name: '&f评'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:betterave: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'betterave-obtenu':
+    material: paper
+    model_data: 10582
+    slot: 20
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f评'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:betterave: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.bettrut'
+
+
+  'ble':
+    material: paper
+    model_data: 10583
+    slot: 21
+    priority: 2
+    display_name: '&f版'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:ble: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'ble-obtenu':
+    material: paper
+    model_data: 10583
+    slot: 21
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f版'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:ble: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.ble'
+
+
+  'carriere':
+    material: paper
+    model_data: 10584
+    slot: 22
+    priority: 2
+    display_name: '&f临'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:carriere: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'carriere-obtenu':
+    material: paper
+    model_data: 10584
+    slot: 22
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f临'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:carriere: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.carriere'
+
+
+  'carottes':
+    material: paper
+    model_data: 10585
+    slot: 23
+    priority: 2
+    display_name: '&f座'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:carottes: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'carottes-obtenu':
+    material: paper
+    model_data: 10585
+    slot: 23
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f座'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:carottes: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.carrots'
+
+
+  'citrouille':
+    material: paper
+    model_data: 10586
+    slot: 24
+    priority: 2
+    display_name: '&f释'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:citrouille: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'citrouille-obtenu':
+    material: paper
+    model_data: 10586
+    slot: 24
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f释'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:citrouille: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.citrouille'
+
+
+  'lac':
+    material: paper
+    model_data: 10587
+    slot: 29
+    priority: 2
+    display_name: '&f景'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:lac: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'lac-obtenu':
+    material: paper
+    model_data: 10587
+    slot: 29
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f景'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:lac: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.lac'
+
+
+  'marecages':
+    material: paper
+    model_data: 10588
+    slot: 30
+    priority: 2
+    display_name: '&f顾'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:marecages: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'marecages-obtenu':
+    material: paper
+    model_data: 10588
+    slot: 30
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f顾'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:marecages: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.marecages'
+
+
+  'melon':
+    material: paper
+    model_data: 10589
+    slot: 31
+    priority: 2
+    display_name: '&f弟'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:melon: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'melon-obtenu':
+    material: paper
+    model_data: 10589
+    slot: 31
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f弟'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:melon: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.melon'
+
+
+  'mine1':
+    material: paper
+    model_data: 10590
+    slot: 32
+    priority: 2
+    display_name: '&f登'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:mine1: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'mine1-obtenu':
+    material: paper
+    model_data: 10590
+    slot: 32
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f登'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:mine1: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.mine1'
+
+
+  'mine2':
+    material: paper
+    model_data: 10591
+    slot: 33
+    priority: 2
+    display_name: '&f货'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:mine2: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'mine2-obtenu':
+    material: paper
+    model_data: 10591
+    slot: 33
+    priority: 1
+    hide_enchantments: true 
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f货'    
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fEcris &#FFFF55:mine2: &fdans le chat pour utiliser cet emote.'
+    - '' 
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'emote.environnement.mine2'
+
+
+  pagesuivante:
+    material: hdb-37795
+    slot: 51
+    display_name: '&#FF9900&lPage suivante'
+    lore:
+      - ''
+      - '&f力 &7Pour aller à la page suivante'
+    left_click_commands:
+      - '[openguimenu] emoteenvironnement2'
+    right_click_commands:
+      - '[openguimenu] emoteenvironnement2'
+
+  retourmenu:
+    material: hdb-37793
+    slot: 49
+    display_name: '&#FF9900&lCollection'
+    lore:
+      - ''
+      - '&f力 &7Pour retourner au menu des collection'
+    left_click_commands:
+      - '[openguimenu] emote'
+    right_click_commands:
+      - '[openguimenu] emote'

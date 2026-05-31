@@ -1,0 +1,455 @@
+# ============================================================
+# GALERIE D'EMOTES : COLLECTION LEXORIA — PAGE 1/2
+# Plugin : DeluxeMenus (Minecraft)
+# ============================================================
+# Ce menu affiche les emotes de la collection Lexoria, thème
+# steampunk propre au serveur (cuivre, engrenages, machines...).
+#
+# FONCTIONNEMENT DU SYSTÈME VERROUILLÉ / DÉVERROUILLÉ :
+# Chaque emote est représentée par DEUX items dans le même slot,
+# différenciés par leur priorité :
+#
+#   Priorité 2 → Item "verrouillé"  : affiché par défaut
+#   Priorité 1 → Item "déverrouillé": affiché si le joueur a la permission
+#
+# DeluxeMenus affiche toujours l'item de priorité la plus basse
+# dont les conditions sont remplies. Si le joueur possède la
+# permission requise, l'item déverrouillé (priorité 1) prend la
+# place de l'item verrouillé (priorité 2).
+#
+# L'item déverrouillé a aussi un enchantement caché qui produit
+# l'effet brillant/scintillant sur l'icône, signe visuel que
+# l'emote est disponible.
+#
+# Emotes page 1 : bronze, voiture, chaine, horloge, cuivre,
+#                 golem de cuivre, tuyau de cuivre, dirigeable,
+#                 engrenage, vapeur
+# ============================================================
+
+# Image de fond (même fond que les autres menus de galerie).
+menu_title: ':offset_-48::emote:'
+
+# 54 cases = 6 rangées de 9 (grand inventaire pour afficher plus d'emotes).
+size: 54
+
+items:
+
+  # --- BORDURE DÉCORATIVE ---
+  # Les cases listées forment un cadre autour de la zone de contenu.
+  # La zone centrale (cases 10-16, 19-25, 28-34, 37-43) est réservée
+  # aux emotes. Les coins et bords sont remplis de vitres bleues.
+  'filler':
+    material: BLUE_STAINED_GLASS_PANE
+    display_name: "&f"
+    slots: [0-8,45-48,50,52,53,9,18,27,36,17,26,35,44]
+
+  # ============================================================
+  # EMOTES — RANGÉE 1 (cases 20 à 24)
+  # ============================================================
+
+  # --- EMOTE : BRONZE (case 20) ---
+  # Version verrouillée : s'affiche si le joueur n'a PAS la permission.
+  'bronze':
+    material: paper
+    model_data: 10593                        # Icône custom : logo bronze steampunk
+    slot: 20
+    priority: 2                              # Priorité haute = affiché par défaut
+    display_name: '&f付'                     # Caractère Unicode = aperçu de l'emote via resource pack
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:bronze: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  # Version déverrouillée : s'affiche si le joueur A la permission.
+  'bronze-obtenu':
+    material: paper
+    model_data: 10593
+    slot: 20
+    priority: 1                              # Priorité basse = prioritaire si condition remplie
+    hide_enchantments: true                  # Cache le texte de l'enchantement dans le lore
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'           # Enchantement fictif pour l'effet brillant/scintillant
+    display_name: '&f付'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:bronze: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.bronze'   # Permission vérifiée par ItemsAdder
+
+  # --- EMOTE : VOITURE (case 21) ---
+  'voiture':
+    material: paper
+    model_data: 0                            # Pas d'icône custom (model_data: 0 = papier vanilla)
+    slot: 21
+    priority: 2
+    display_name: '&f伯'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:voiture: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'voiture-obtenu':
+    material: paper
+    model_data: 10594
+    slot: 21
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f伯'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:voiture: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.car'
+
+  # --- EMOTE : CHAINE (case 22) ---
+  'chaine':
+    material: paper
+    model_data: 10595
+    slot: 22
+    priority: 2
+    display_name: '&f慢'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:chaine: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'chaine-obtenu':
+    material: paper
+    model_data: 10595
+    slot: 22
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f慢'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:chaine: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.chain'
+
+  # --- EMOTE : HORLOGE (case 23) ---
+  'horloge':
+    material: paper
+    model_data: 10596
+    slot: 23
+    priority: 2
+    display_name: '&f欧'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:horloge: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'horloge-obtenu':
+    material: paper
+    model_data: 10596
+    slot: 23
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f欧'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:horloge: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.clock'
+
+  # --- EMOTE : CUIVRE (case 24) ---
+  'cuivre':
+    material: paper
+    model_data: 10597
+    slot: 24
+    priority: 2
+    display_name: '&f换'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:cuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'cuivre-obtenu':
+    material: paper
+    model_data: 10597
+    slot: 24
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f换'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:cuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.copper'
+
+  # ============================================================
+  # EMOTES — RANGÉE 2 (cases 29 à 33)
+  # ============================================================
+
+  # --- EMOTE : GOLEM DE CUIVRE (case 29) ---
+  'golemcuivre':
+    material: paper
+    model_data: 10598
+    slot: 29
+    priority: 2
+    display_name: '&f闻'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:golemcuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'golemcuivre-obtenu':
+    material: paper
+    model_data: 10598
+    slot: 29
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f闻'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:golemcuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.copper_golem'
+
+  # --- EMOTE : TUYAU DE CUIVRE (case 30) ---
+  'tuyaucuivre':
+    material: paper
+    model_data: 10599
+    slot: 30
+    priority: 2
+    display_name: '&f危'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:tuyaucuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'tuyaucuivre-obtenu':
+    material: paper
+    model_data: 10599
+    slot: 30
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f危'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:tuyaucuivre: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.copper_tuyau'
+
+  # --- EMOTE : DIRIGEABLE (case 31) ---
+  'dirigeable':
+    material: paper
+    model_data: 10600
+    slot: 31
+    priority: 2
+    display_name: '&f忙'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:dirigeable: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'dirigeable-obtenu':
+    material: paper
+    model_data: 10600
+    slot: 31
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f忙'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:dirigeable: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.dirigeable'
+
+  # --- EMOTE : ENGRENAGE (case 32) ---
+  'engrenage':
+    material: paper
+    model_data: 10601
+    slot: 32
+    priority: 2
+    display_name: '&f核'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:engrenage: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'engrenage-obtenu':
+    material: paper
+    model_data: 10601
+    slot: 32
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f核'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:engrenage: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.engrenage'
+
+  # --- EMOTE : VAPEUR (case 33) ---
+  'vapeur':
+    material: paper
+    model_data: 10611
+    slot: 33
+    priority: 2
+    display_name: '&f监'
+    lore:
+    - ''
+    - '&#FF9900Statut : &#ff4d4dVerrouillé ❌'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:vapeur: &fdans le chat pour utiliser cet emote.'
+    - ''
+
+  'vapeur-obtenu':
+    material: paper
+    model_data: 10611
+    slot: 33
+    priority: 1
+    hide_enchantments: true
+    enchantments:
+    - 'PROTECTION_ENVIRONMENTAL;3'
+    display_name: '&f监'
+    lore:
+    - ''
+    - '&#FF9900Statut : &aDéverrouillé &2&l✔'
+    - ''
+    - '&f提 &#FF9900Utilisation'
+    - ' &8↳ &fÉcris &#FFFF55:vapeur: &fdans le chat pour utiliser cet emote.'
+    - ''
+    view_requirement:
+      requirements:
+        elite_requirement:
+          type: has permission
+          permission: 'ia.user.image.use.emote.lexoria.vapeur'
+
+  # ============================================================
+  # NAVIGATION
+  # ============================================================
+
+  # --- BOUTON : PAGE SUIVANTE (case 51) ---
+  # Tête custom via HeadDatabase (hdb-XXXXX = ID dans la base de données de têtes).
+  pagesuivante:
+    material: hdb-37795                      # Tête custom "flèche suivante"
+    slot: 51
+    display_name: '&#FF9900&lPage suivante'
+    lore:
+      - ''
+      - '&f力 &7Pour aller à la page suivante'
+    left_click_commands:
+      - '[openguimenu] emotelexoria2'         # Ouvre la page 2 de la collection Lexoria
+    right_click_commands:
+      - '[openguimenu] emotelexoria2'         # Fonctionne aussi au clic droit
+
+  # --- BOUTON : RETOUR AU MENU PRINCIPAL (case 49) ---
+  retourmenu:
+    material: hdb-37793                      # Tête custom "retour"
+    slot: 49
+    display_name: '&#FF9900&lCollection'
+    lore:
+      - ''
+      - '&f力 &7Pour retourner au menu des collection'
+    left_click_commands:
+      - '[openguimenu] emote'                 # Retourne au menu principal des collections
+    right_click_commands:
+      - '[openguimenu] emote'
